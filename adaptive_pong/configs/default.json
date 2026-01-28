@@ -1,0 +1,42 @@
+{
+    "display": {
+        "width": 800,
+        "height": 600,
+        "fps": 60,
+        "title": "Adaptive Pong"
+    },
+    "game": {
+        "winning_score": 11,
+        "ball_start_speed": 300,
+        "ball_max_speed": 600,
+        "ball_speed_increment": 15,
+        "ball_radius": 8,
+        "paddle_width": 12,
+        "paddle_height": 80,
+        "paddle_margin": 30,
+        "paddle_speed": 400
+    },
+    "ai": {
+        "reaction_delay_ms": 180,
+        "max_speed": 380,
+        "tracking_noise": 0.15,
+        "base_error": 20,
+        "smoothing_factor": 0.1
+    },
+    "learning": {
+        "num_bins": 9,
+        "learning_rate": 0.1,
+        "weight_decay": 0.0001,
+        "min_confidence_for_anticipation": 0.3,
+        "max_anticipation_offset": 50,
+        "noise_reduction_factor": 0.5
+    },
+    "colors": {
+        "background": [15, 15, 25],
+        "paddle": [220, 220, 240],
+        "ball": [255, 200, 100],
+        "text": [200, 200, 220],
+        "accent": [100, 180, 255],
+        "grid": [40, 40, 60]
+    }
+}
